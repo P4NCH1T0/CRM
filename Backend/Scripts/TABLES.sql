@@ -1,0 +1,30 @@
+create database CRM_BREVIA
+USE CRM_BREVIA
+
+CREATE TABLE USERS (
+	UserId INT IDENTITY(1,1) PRIMARY KEY,
+	Name VARCHAR(20),
+	FLastName VARCHAR(20),
+	MLastNAme VARCHAR(20),
+	Login VARCHAR(20),
+	Password VARCHAR(20),
+	Status int
+);
+
+CREATE TABLE COMPANY (
+	CompanyId INT IDENTITY(1,1) PRIMARY KEY,
+	Name VARCHAR(40),
+	Status int 
+);
+
+CREATE TABLE CLIENTS (
+    ClientId INT IDENTITY(1,1) PRIMARY KEY,
+    Name VARCHAR(20),
+    FLastName VARCHAR(20),
+    MLastName VARCHAR(20),
+    CompanyId INT,
+    Status INT,
+    CONSTRAINT FK_CLIENTS_COMPANY
+        FOREIGN KEY (CompanyId) REFERENCES COMPANY(CompanyId)
+);
+

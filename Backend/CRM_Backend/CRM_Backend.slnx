@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Repository/Repository.csproj" Id="8e4beff0-6b9a-4a1d-8e6a-d3a836017f71" />
+  <Project Path="../Scripts/Scripts.csproj" Id="54dad69f-a557-4284-b4af-e547349edf8d" />
+  <Project Path="../Services/Services.csproj" Id="477e6991-8e33-4a40-bf20-8cd81275b8c7" />
+  <Project Path="CRM_Backend.csproj" />
+</Solution>
